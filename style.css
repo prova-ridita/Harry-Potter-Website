@@ -1,15 +1,32 @@
 body{
-    background-color: rgb(2, 2, 46)
+    background-color: rgb(3, 3, 26)
 }
-h1{
+#p3{
+    font-family: HarryP;
+    font-size:100px ;
     color: goldenrod
 }
-h2{
+#p4{
+    font-family: HarryP;
+    font-size: 60px;
     color: bisque
 }
 #p1{
+    font-family: HarryP;
+    font-size: 50px;
     color: brown
+
 }
 #p2{
+    font-family: HarryP;
+    font-size: 50px;
     color: brown
+}
+@font-face {
+    font-family:HarryP;
+    src: url("fonts/HARRYP__ (3).TTF");
+}
+#p5{
+    font-family: Harryp;
+    font-size: 25px;
 }

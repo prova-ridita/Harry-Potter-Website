@@ -1,26 +1,36 @@
 body{
+    background-image: url(videoframe_7960.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
     background-color: rgb(3, 3, 26)
 }
 #p3{
+    margin: auto;
+    text-shadow: 5PX 5PX 5PX rgb(216, 169, 15);
     font-family: HarryP;
     font-size:100px ;
     color: goldenrod
 }
 #p4{
+    text-shadow: 3px 3px 5px rgba(0, 0, 255, 0.61);
     font-family: HarryP;
     font-size: 60px;
-    color: bisque
+    color: rgb(253, 209, 154)
 }
 #p1{
+    text-shadow: 2px 2px 3px rgba(1, 1, 58, 0.897);
     font-family: HarryP;
     font-size: 50px;
-    color: brown
+    color: rgb(182, 176, 176)
 
 }
 #p2{
+    text-shadow: 2px 2px 3px rgba(2, 9, 70, 0.815);
     font-family: HarryP;
     font-size: 50px;
-    color: brown
+    color: rgb(173, 159, 159)
 }
 @font-face {
     font-family:HarryP;
@@ -29,4 +39,84 @@ body{
 #p5{
     font-family: Harryp;
     font-size: 25px;
+}
+.gryffindor img{
+    width: 200px;
+    height: 300px;
+}
+.ravenclaw img{
+    width: 200px;
+    height: 300px;
+}
+.hufflepuff img{
+    width: 200px;
+    height: 300px;
+}
+.slytherin img{
+    width: 200px;
+    height: 300px;
+}
+.house {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    padding: 40px 20px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+.house:hover {
+    transform: translateY(-5px);
+}
+
+/* Gryffindor - Red and Gold */
+.gryffindor {
+    background: linear-gradient(135deg, #8b0000, #ff6b6b);
+    box-shadow: 0 8px 25px rgba(139, 0, 0, 0.4);
+}
+.gryffindor img {
+    width: 200px;
+    height: 300px;
+}
+
+/* Ravenclaw - Blue and Bronze */
+.ravenclaw {
+    background: linear-gradient(135deg, #2c3e50, #5a9bd5);
+    box-shadow: 0 8px 25px rgba(44, 62, 80, 0.4);
+}
+.ravenclaw img {
+    width: 200px;
+    height: 300px;
+}
+
+/* Hufflepuff - Yellow and Black */
+.hufflepuff {
+    background: linear-gradient(135deg, #f1c40f, #e67e22);
+    box-shadow: 0 8px 25px rgba(241, 196, 15, 0.4);
+}
+.hufflepuff img {
+    width: 200px;
+    height: 300px;
+}
+
+/* Slytherin - Green and Silver */
+.slytherin {
+    background: linear-gradient(135deg, #1a1a2e, #2d2d50);
+    box-shadow: 0 8px 25px rgba(26, 26, 46, 0.4);
+}
+.slytherin img {
+    width: 200px;
+    height: 300px;
+}
+
+/* House text styling */
+.house-text h2 {
+    margin: 0 0 10px 0;
+    font-size: 2em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.house-text p {
+    margin: 0;
+    font-size: 1.1em;
+    line-height: 1.6;
 }

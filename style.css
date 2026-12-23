@@ -63,60 +63,77 @@ body{
     color: white;
     padding: 40px 20px;
     border-radius: 12px;
-    transition: transform 0.3s ease;
-}
-.house:hover {
-    transform: translateY(-5px);
 }
 
-/* Gryffindor - Red and Gold */
 .gryffindor {
     background: linear-gradient(135deg, #8b0000, #ff6b6b);
     box-shadow: 0 8px 25px rgba(139, 0, 0, 0.4);
+    font-size: 25px;
 }
 .gryffindor img {
     width: 200px;
     height: 300px;
 }
 
-/* Ravenclaw - Blue and Bronze */
 .ravenclaw {
     background: linear-gradient(135deg, #2c3e50, #5a9bd5);
     box-shadow: 0 8px 25px rgba(44, 62, 80, 0.4);
+    font-size: 25px;
 }
 .ravenclaw img {
     width: 200px;
     height: 300px;
 }
 
-/* Hufflepuff - Yellow and Black */
 .hufflepuff {
     background: linear-gradient(135deg, #f1c40f, #e67e22);
     box-shadow: 0 8px 25px rgba(241, 196, 15, 0.4);
+    font-size: 25px;
 }
 .hufflepuff img {
     width: 200px;
     height: 300px;
 }
 
-/* Slytherin - Green and Silver */
 .slytherin {
     background: linear-gradient(135deg, #1a1a2e, #2d2d50);
     box-shadow: 0 8px 25px rgba(26, 26, 46, 0.4);
+    font-size: 25px;
 }
 .slytherin img {
     width: 200px;
     height: 300px;
 }
 
-/* House text styling */
 .house-text h2 {
-    margin: 0 0 10px 0;
-    font-size: 2em;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    font-size: 60px;
 }
 .house-text p {
-    margin: 0;
-    font-size: 1.1em;
-    line-height: 1.6;
+    font-size: 30px
+}
+
+.character img {
+    height: 300px;
+    width: 250px;
+}
+.character {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px;
+}
+
+.character-text {
+    background-color: rgba(15, 4, 51, 0.938);
+    color: rgb(182, 175, 175);
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    font-size: 20px;
+}
+nav a {
+    color: rgb(163, 142, 142);
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 20px;
 }
